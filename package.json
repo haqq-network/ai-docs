@@ -36,7 +36,7 @@
     "@types/prettier": "3.0.0",
     "autoprefixer": "10.4.20",
     "browserslist": "4.24.4",
-    "postcss": "8.5.1",
+    "postcss": "8.5.23",
     "prettier": "3.4.2",
     "tailwindcss": "3.4.17",
     "typescript": "5.7.3"
